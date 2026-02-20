@@ -1,0 +1,5 @@
+001,Monitor,200.0,5
+002,Teclado Gamer,50.0,5
+003	,Procesador Ryzen,200.0,3
+004,Tarjeta Grafica,300.0,4
+005,Fuente de Poder,80.0,9
