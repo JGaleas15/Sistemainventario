@@ -46,4 +46,4 @@ Jefferson Galeas
 
 Universidad Estatal Amazonica
 
-Programacion Orientada a Objetos
+Desarrollo de Aplicaciones Web
