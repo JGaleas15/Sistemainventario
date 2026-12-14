@@ -46,4 +46,4 @@ Jefferson Galeas
 
 Universidad Estatal Amazonica
 
-Desarrollo de Aplicaciones Web
+Sistemas Operativos
